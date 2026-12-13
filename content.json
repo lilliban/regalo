@@ -1,0 +1,875 @@
+{
+  "_istruzioni": "Modifica solo i testi tra virgolette. Le date sono nel formato AAAA-MM-GG (fuso Europe/Rome). 'sbloccaIl': null = aperta subito. Nei testi, a capo = \n. Il titolo iniziale è 'titolo' + il nome in meta.lui. 'attivita' è la sequenza delle 12 sorprese NELL'ORDINE in cui lui le scoprirà: il primo ciondolo che apre (qualunque sia) mostra la prima attività, il secondo la seconda, e così via. Se un'attività ha 'sbloccaIl' nel futuro, i ciondoli rimasti restano chiusi fino a quel giorno. Ogni attività si apre una volta sola; con 'rileggibile': true lui la può rileggere. 'forme' sono le forme dei ciondoli (una per attività), distribuiti da soli sulle 5 ghirlande: 'cuore', 'stella' o 'luna'. Le carte d'affetto con un disegno animato hanno tipo 'disegno' e 'disegno' = 'fiori' oppure 'pretzel'. 'facce' sono i quattro lati della scatola. Per provare da capo: aggiungi ?ricomincia all'indirizzo. Tabelloni: 'voli' è il tabellone delle partenze ('evidenzia': true = la riga gialla che lampeggia); 'treni' sono i treni per l'aeroporto: la risposta giusta si calcola da sola (il treno non cancellato che, con l'eventuale ritardo scritto come \"Ritardo 20'\", arriva entro 'arrivareEntro'). Ci deve essere un solo treno giusto. 'gioco': true = si può riprovare finché non è risolto. Crucipuzzle: 'griglia' sono le righe di lettere, 'parole' quelle da trovare (il gioco le cerca da solo nella griglia, in tutte le 8 direzioni). Le lettere che non appartengono a nessuna parola, lette riga per riga, formano 'frase'. Se cambi le parole va rigenerata la griglia. Colore del pacco: 'meta.pacco' può essere \"nero\" (nero con fiocco giallo) o \"viola\" (viola con fiocco verde).",
+  "meta": {
+    "lui": "Giocatore 2",
+    "lei": "Giocatrice 1",
+    "fusoOrario": "Europe/Rome",
+    "natale": "2026-12-25",
+    "compleanno": "2026-12-28",
+    "titoloPagina": "Un regalo per te",
+    "pacco": "nero"
+  },
+  "vite": {
+    "messaggioPieno": "Tutti i cuori pieni. Il mistero è pronto per essere risolto."
+  },
+  "intro": {
+    "titolo": "Per te,",
+    "scorri": "Scorri per aprire",
+    "frasi": [
+      "C'è qualcosa che brilla, là dentro.",
+      "Tredici sorprese appese, tutte per te.",
+      "Scegline una",
+      "E quattro lati"
+    ],
+    "caricamento": "Sto incartando il regalo…",
+    "senza3d": "Il tuo dispositivo non mostra il 3D: ecco la scatola, già aperta.",
+    "aiutoCuori": "Presta molta attenzione a ogni carta: non potrai tornare indietro.",
+    "aiutoLati": "Tocca un lato della scatola"
+  },
+  "facce": [
+    {
+      "titolo": "Lato davanti",
+      "testo": "Testo segnaposto per la prima foto."
+    },
+    {
+      "titolo": "Lato dietro",
+      "testo": "Testo segnaposto per la seconda foto."
+    },
+    {
+      "titolo": "Lato sinistro",
+      "testo": "Testo segnaposto per la terza foto."
+    },
+    {
+      "titolo": "Lato destro",
+      "testo": "Testo segnaposto per la quarta foto."
+    }
+  ],
+  "forme": [
+    "cuore",
+    "stella",
+    "luna",
+    "cuore",
+    "stella",
+    "cuore",
+    "stella",
+    "cuore",
+    "luna",
+    "cuore",
+    "stella",
+    "luna",
+    "cuore"
+  ],
+  "attivita": [
+    {
+      "id": "fiori",
+      "tipo": "disegno",
+      "etichetta": "Fiori",
+      "titolo": "Per te",
+      "sbloccaIl": null,
+      "cuori": 1,
+      "rileggibile": true,
+      "disegno": "fiori",
+      "descrizione": "Un mazzo di girasoli che sbocciano, con felci e rametti gialli, in un vaso azzurro con una fascia d'oro."
+    },
+    {
+      "id": "crucipuzzle",
+      "tipo": "crucipuzzle",
+      "gioco": true,
+      "etichetta": "Crucipuzzle",
+      "titolo": "Trova tutte le parole nascoste",
+      "sbloccaIl": null,
+      "cuori": 1,
+      "consegna": "Trascina sulle lettere, in qualsiasi direzione: anche al contrario o in diagonale. Quando le avrai trovate tutte, le lettere che restano avranno qualcosa da dirti.",
+      "griglia": [
+        "OILVISCHIOIP",
+        "IEATREPOCANC",
+        "CLFIOCCOGLVA",
+        "CAIAICGCIOEM",
+        "ATHDLOHAOARP",
+        "RAAIGTILLSNA",
+        "BNACOTRLAEON",
+        "BPLEFOLEGRNE",
+        "AELMICANEPIL",
+        "RSEBRSNNRRML",
+        "OITRGIDALOAA",
+        "NASEABACSSCO"
+      ],
+      "parole": [
+        "ABBRACCIO",
+        "AGRIFOGLIO",
+        "BISCOTTO",
+        "CAMINO",
+        "CAMPANELLA",
+        "CANNELLA",
+        "COPERTA",
+        "DICEMBRE",
+        "FIOCCO",
+        "GHIRLANDA",
+        "INVERNO",
+        "NATALE",
+        "REGALO",
+        "SORPRESA",
+        "STELLA",
+        "VISCHIO"
+      ],
+      "frase": "IL PAGLIACCIO HA PERSO IL NASO"
+    },
+    {
+      "id": "wordle",
+      "tipo": "parola",
+      "gioco": true,
+      "etichetta": "Parola",
+      "titolo": "La parola segreta",
+      "sbloccaIl": null,
+      "cuori": 1,
+      "parola": "BASCO",
+      "tentativi": 6,
+      "consegna": "Indovina la parola di 5 lettere. Hai 6 tentativi: scrivi una parola e premi Invio, i colori ti dicono quanto ci sei andato vicino.",
+      "battuta": "Mi manca una parola… e non solo quella.",
+      "immagine": "assets/img/pagliaccio.webp",
+      "descrizioneImmagine": "Un gatto grigio vestito da pagliaccio, con il cappello a punta e il colletto arricciato. Al posto del naso non c'è niente.",
+      "vinto": "BASCO. Tienila a mente: è un pezzo di qualcosa di più grande.",
+      "perso": "Tentativi finiti. Niente paura: si ricomincia da capo."
+    },
+    {
+      "id": "labirinto",
+      "tipo": "labirinto",
+      "gioco": true,
+      "etichetta": "Labirinto",
+      "titolo": "Segui il guinzaglio",
+      "sbloccaIl": null,
+      "cuori": 1,
+      "consegna": "Scorri giù e segui il guinzaglio: ti porta a un labirinto. Entra dall'angolo in basso e porta il cane fino alla ciotola, con le frecce della tastiera.",
+      "frase": "Fino alla ciotola!",
+      "sottotitolo": "Ha fame. Tanta fame. La pappa è dall'altra parte.",
+      "via": "Usa le frecce (o W A S D): tienile premute per correre.",
+      "vinto": "Ce l'ha fatta! Però nella ciotola manca già metà della pappa… e lì accanto ci sono impronte piccole e tonde. Non sono di un cane.",
+      "lato": 25
+    },
+    {
+      "id": "tabelloni",
+      "tipo": "tabelloni",
+      "gioco": true,
+      "etichetta": "Partenze",
+      "titolo": "Il treno giusto",
+      "sbloccaIl": null,
+      "cuori": 1,
+      "domanda": "Devi prendere il volo per Buenos Aires delle 20:50. Per i voli intercontinentali bisogna essere in aeroporto due ore prima. Quale treno prendi?",
+      "arrivareEntro": "18:50",
+      "vinto": "Perfetto: arrivi in aeroporto alle 18:45, con cinque minuti di margine. Buon viaggio.",
+      "voli": [
+        {
+          "destinazione": "Londra",
+          "ora": "19:05",
+          "gate": "A3",
+          "stato": "Partito"
+        },
+        {
+          "destinazione": "New York",
+          "ora": "19:40",
+          "gate": "C7",
+          "stato": "Imbarco chiuso"
+        },
+        {
+          "destinazione": "Parigi",
+          "ora": "20:30",
+          "gate": "B4",
+          "stato": "Ultima chiamata",
+          "evidenzia": true
+        },
+        {
+          "destinazione": "Tokyo",
+          "ora": "20:35",
+          "gate": "E2",
+          "stato": "In orario"
+        },
+        {
+          "destinazione": "Buenos Aires",
+          "ora": "20:50",
+          "gate": "E7",
+          "stato": "In orario"
+        },
+        {
+          "destinazione": "Lisbona",
+          "ora": "21:10",
+          "gate": "A1",
+          "stato": "Ritardo 30'"
+        },
+        {
+          "destinazione": "Istanbul",
+          "ora": "21:25",
+          "gate": "D5",
+          "stato": "Check-in aperto"
+        }
+      ],
+      "treni": [
+        {
+          "treno": "R 2041",
+          "partenza": "17:40",
+          "arrivo": "18:20",
+          "binario": "3",
+          "stato": "Ritardo 40'"
+        },
+        {
+          "treno": "FL 2043",
+          "partenza": "17:55",
+          "arrivo": "18:35",
+          "binario": "5",
+          "stato": "Cancellato"
+        },
+        {
+          "treno": "R 2045",
+          "partenza": "18:00",
+          "arrivo": "18:35",
+          "binario": "2",
+          "stato": "Ritardo 20'"
+        },
+        {
+          "treno": "FL 2047",
+          "partenza": "18:05",
+          "arrivo": "18:45",
+          "binario": "4",
+          "stato": "In orario"
+        },
+        {
+          "treno": "R 2049",
+          "partenza": "18:15",
+          "arrivo": "18:55",
+          "binario": "1",
+          "stato": "In orario"
+        },
+        {
+          "treno": "FL 2051",
+          "partenza": "18:30",
+          "arrivo": "19:10",
+          "binario": "5",
+          "stato": "In orario"
+        }
+      ],
+      "nastro": "Ogni viaggio è più bello se lo fai con la persona giusta."
+    },
+    {
+      "id": "cartella",
+      "tipo": "cartella",
+      "gioco": true,
+      "etichetta": "Cartella",
+      "titolo": "Una foto ritrovata",
+      "sbloccaIl": null,
+      "cuori": 1,
+      "consegna": "Sulla scrivania è rimasta una cartella. Aprila: dentro c'è una foto.",
+      "nomeCartella": "Da non aprire",
+      "domanda": "Dove ho scattato questa foto?",
+      "risposta": "Fabriano",
+      "descrizione": "Una porta ad arco di mattoni, chiusa da pannelli di legno con un lucchetto, piena di scritte a pennarello e un graffito verde.",
+      "sbagliato": "No, non è lì. Guarda meglio e riprova.",
+      "aiuto": "Un aiutino: è nelle Marche, ed è famosa per la carta.",
+      "vinto": "Fabriano, proprio lì."
+    },
+    {
+      "id": "scelte",
+      "tipo": "sola",
+      "gioco": true,
+      "etichetta": "Scelte",
+      "titolo": "Una scelta sola",
+      "sbloccaIl": null,
+      "cuori": 1,
+      "domande": [
+        {
+          "domanda": "Chi ha giocato a palla avvelenata con un pezzo di carbone?",
+          "giusta": "Lorenzo, Jacopo, Simone e Michele",
+          "altre": [
+            "Lorenzo, Jacopo, Mario e Simone",
+            "Lorenzo, Simone, Michele e Mario",
+            "Jacopo, Mario, Simone e Michele",
+            "Mario, Jacopo, Lorenzo e Michele"
+          ]
+        },
+        {
+          "domanda": "Chi fa la carbonara migliore?",
+          "giusta": "Davide",
+          "altre": [
+            "Dada",
+            "Primo Piatto",
+            "Arte e Farina"
+          ]
+        },
+        {
+          "domanda": "Dove ho mangiato il dolce del Papa?",
+          "giusta": "Loreto",
+          "altre": [
+            "Civitanova"
+          ]
+        },
+        {
+          "domanda": "E a che gusto era?",
+          "giusta": "Pistacchio e amarena",
+          "altre": [
+            "Pistacchio e cioccolato bianco",
+            "Cioccolato bianco e cocco",
+            "Cocco e pistacchio",
+            "Cocco e amarena",
+            "Cioccolato bianco e amarena"
+          ]
+        }
+      ],
+      "giusto": "Sì!",
+      "sbagliato": "No! Era questa.",
+      "vintoTitolo": "Tutte giuste!",
+      "vinto": "Quattro domande difficili, archiviate."
+    },
+    {
+      "id": "lucine",
+      "tipo": "cartella",
+      "modo": "colori",
+      "gioco": true,
+      "etichetta": "Lucine",
+      "titolo": "Le lucine",
+      "sbloccaIl": null,
+      "cuori": 1,
+      "consegna": "Un'altra cartella sulla scrivania. Dentro c'è una foto, ma qualcuno ha spento le luci.",
+      "nomeCartella": "Quella sera",
+      "domanda": "Di che colore erano le lucine?",
+      "suggerimento": "Tocca un colore: le lucine si accendono così.",
+      "colori": [
+        {
+          "nome": "Azzurro",
+          "colore": "#56c8ff"
+        },
+        {
+          "nome": "Blu",
+          "colore": "#2f55ff"
+        },
+        {
+          "nome": "Indaco",
+          "colore": "#5b3bff"
+        },
+        {
+          "nome": "Viola",
+          "colore": "#9a4dff"
+        }
+      ],
+      "risposta": "Blu",
+      "immagini": {
+        "dietro": "assets/img/cartella-pesci-dietro.webp",
+        "davanti": "assets/img/cartella-pesci-davanti.webp",
+        "proporzione": "664 / 534",
+        "foto": "assets/img/camera-spenta.webp",
+        "accesa": "assets/img/camera.webp",
+        "alone": "assets/img/camera-alone.png",
+        "nuclei": "assets/img/camera-nuclei.png"
+      },
+      "descrizione": "Una camera al buio: un letto singolo con un cuore di petali rossi sulla coperta, una candela accesa sul comodino e un filo di lucine sopra la testiera.",
+      "sbagliato": "Mmm, no: erano di un altro colore. Riprova.",
+      "aiuto": "Un aiutino: niente sfumature strane, era il colore più semplice.",
+      "vinto": "Blu, proprio così."
+    },
+    {
+      "id": "date",
+      "tipo": "date",
+      "gioco": true,
+      "etichetta": "Date",
+      "titolo": "Le nostre date",
+      "sbloccaIl": null,
+      "cuori": 1,
+      "consegna": "Otto domande, quattro ritagli per ognuna. Le date sono tutte vicine: occhio, hai un solo tentativo per domanda. Clicca la risposta giusta (oppure premi 1, 2, 3, 4).",
+      "domande": [
+        {
+          "domanda": "Il primo concerto insieme?",
+          "giusta": "16 luglio 2023",
+          "altre": [
+            "26 luglio 2023",
+            "16 giugno 2023",
+            "18 luglio 2023"
+          ],
+          "diario": "il primo concerto insieme"
+        },
+        {
+          "domanda": "Di chi?",
+          "giusta": "Bunker",
+          "altre": [
+            "Calcutta",
+            "Gazzelle",
+            "Fulminacci"
+          ]
+        },
+        {
+          "domanda": "Cosa indossavi?",
+          "giusta": "Camicia",
+          "altre": [
+            "Felpa",
+            "Maglietta a righe",
+            "Giacca di jeans"
+          ]
+        },
+        {
+          "domanda": "Cosa mi hai scritto sul fondo del caffè?",
+          "giusta": "Take a break",
+          "altre": [
+            "Good morning",
+            "Smile",
+            "Ti amo"
+          ]
+        },
+        {
+          "domanda": "Quando abbiamo scopato con i petali sul letto?",
+          "giusta": "23 settembre 2023",
+          "altre": [
+            "13 settembre 2023",
+            "23 ottobre 2023",
+            "22 settembre 2023"
+          ],
+          "diario": "i petali sul letto"
+        },
+        {
+          "domanda": "Quando siamo andati a Barcellona?",
+          "giusta": "5 marzo 2024",
+          "altre": [
+            "15 marzo 2024",
+            "5 aprile 2024",
+            "3 marzo 2024"
+          ],
+          "diario": "Barcellona"
+        },
+        {
+          "domanda": "Quando siamo andati al concerto di Emiliano Effe (quello con le fiamme)?",
+          "giusta": "1 ottobre 2023",
+          "altre": [
+            "10 ottobre 2023",
+            "1 novembre 2023",
+            "30 settembre 2023"
+          ],
+          "diario": "Emiliano Effe, quello con le fiamme"
+        },
+        {
+          "domanda": "Quando ti sei laureato?",
+          "giusta": "28 gennaio 2026",
+          "altre": [
+            "26 gennaio 2026",
+            "28 febbraio 2026",
+            "18 gennaio 2026"
+          ],
+          "diario": "la tua laurea"
+        }
+      ],
+      "sbagliato": "No! Era questa.",
+      "giusto": "Sì!",
+      "vintoTitolo": "Tutte giuste!",
+      "vinto": "Ecco le nostre date, in fila."
+    },
+    {
+      "id": "cruciverba",
+      "tipo": "cruciverba",
+      "gioco": true,
+      "etichetta": "Cruciverba",
+      "titolo": "Lo stagno",
+      "sbloccaIl": null,
+      "cuori": 1,
+      "parola": "SCAMBIATO",
+      "consegna": "Segui la rana giù nello stagno: in fondo c'è un cruciverba. Clicca una casella o una definizione e scrivi. Le caselle colorate, lette in ordine, nascondono una parola.",
+      "parole": [
+        {
+          "domanda": "Chi è la regina di Roccaraso?",
+          "risposta": "RITADECRESCENZO",
+          "riga": 6,
+          "colonna": 1,
+          "verso": "O",
+          "lunghezze": "4, 2, 9"
+        },
+        {
+          "domanda": "Come si chiama il gatto più grande che conosco?",
+          "risposta": "CIUNCUSMAXIMUM",
+          "riga": 0,
+          "colonna": 10,
+          "verso": "V"
+        },
+        {
+          "domanda": "Dove compriamo il gelato?",
+          "risposta": "PINGUINO",
+          "riga": 12,
+          "colonna": 6,
+          "verso": "O"
+        },
+        {
+          "domanda": "Qual è il vero nome dei gatti?",
+          "risposta": "GIROLAMO",
+          "riga": 3,
+          "colonna": 15,
+          "verso": "V"
+        },
+        {
+          "domanda": "Il vero nome di Biancaneve?",
+          "risposta": "MARIACHIARA",
+          "riga": 8,
+          "colonna": 2,
+          "verso": "O"
+        },
+        {
+          "domanda": "Qual è l'ingrediente segreto di zio Antonio?",
+          "risposta": "AROMAT",
+          "riga": 8,
+          "colonna": 3,
+          "verso": "V"
+        },
+        {
+          "domanda": "Come si chiama la prima pianta che mi hai regalato?",
+          "risposta": "CICLAMINO",
+          "riga": 6,
+          "colonna": 7,
+          "verso": "V"
+        },
+        {
+          "domanda": "Con chi abbiamo fatto la challenge «non vedo, non sento, non parlo»?",
+          "risposta": "VERONICA",
+          "riga": 10,
+          "colonna": 0,
+          "verso": "O"
+        },
+        {
+          "domanda": "Dove hai messo per la prima volta il cono di Exploding Kittens?",
+          "risposta": "MARE",
+          "riga": 4,
+          "colonna": 1,
+          "verso": "V"
+        },
+        {
+          "domanda": "Completa la frase: «da ma sono così tanto…»",
+          "risposta": "BRUTTA",
+          "riga": 2,
+          "colonna": 8,
+          "verso": "O"
+        },
+        {
+          "domanda": "Su cosa siamo saliti al Matese?",
+          "risposta": "FUNGO",
+          "riga": 10,
+          "colonna": 12,
+          "verso": "V"
+        },
+        {
+          "domanda": "Chi era il tuo primo amico all'uni?",
+          "risposta": "DENNIS",
+          "riga": 9,
+          "colonna": 1,
+          "verso": "V"
+        },
+        {
+          "domanda": "Cosa ho bevuto di molto buono a Barcellona?",
+          "risposta": "SANGRIA",
+          "riga": 0,
+          "colonna": 4,
+          "verso": "V"
+        },
+        {
+          "domanda": "Dove ci siamo visti per la prima volta?",
+          "risposta": "BUS",
+          "riga": 2,
+          "colonna": 8,
+          "verso": "V"
+        },
+        {
+          "domanda": "Dove mi hai scritto «notte Ale ❤️ 🌙»?",
+          "risposta": "PIATTO",
+          "riga": 13,
+          "colonna": 0,
+          "verso": "O"
+        },
+        {
+          "domanda": "Di cosa sei grande estimatore?",
+          "risposta": "PANE",
+          "riga": 1,
+          "colonna": 13,
+          "verso": "V"
+        },
+        {
+          "domanda": "A che versione di poker abbiamo giocato io e te?",
+          "risposta": "STRIP",
+          "riga": 0,
+          "colonna": 4,
+          "verso": "O"
+        },
+        {
+          "domanda": "Chi ha scolpito il cazzo?",
+          "risposta": "SEBA",
+          "riga": 5,
+          "colonna": 12,
+          "verso": "V"
+        }
+      ],
+      "chiave": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          14,
+          7
+        ]
+      ],
+      "vinto": "SCAMBIATO. Quindi non è stato proprio un furto… Mettila accanto alle altre parole."
+    },
+    {
+      "id": "bolle",
+      "tipo": "bolle",
+      "gioco": true,
+      "etichetta": "Bolle",
+      "titolo": "Gonfia la risposta",
+      "sbloccaIl": null,
+      "cuori": 1,
+      "marchio": "a memoria",
+      "bottone": "Rispondi",
+      "personaggio": {
+        "ferma": "assets/img/bolle-ferma.webp",
+        "salta": "assets/img/bolle-salta.webp",
+        "saluta": "assets/img/bolle-saluta.webp",
+        "descrizione": "Una figurina con la faccia rosa, gli occhi a rombo, il berretto nero e una giacca blu con una riga rossa."
+      },
+      "domande": [
+        {
+          "domanda": "Con che formaggio si fa la carbonara?",
+          "tappa": "La carbonara",
+          "risposta": "Parmigiano",
+          "accetta": [
+            "Parmiggiano",
+            "Parmigiano Reggiano"
+          ]
+        },
+        {
+          "domanda": "E la cacio e pepe?",
+          "tappa": "La cacio e pepe",
+          "risposta": "Pecorino"
+        },
+        {
+          "domanda": "Di che marca sono gli occhiali che mi piacevano e non ho comprato?",
+          "tappa": "Gli occhiali",
+          "risposta": "Gucci"
+        },
+        {
+          "domanda": "A che gioco abbiamo giocato insieme?",
+          "tappa": "Il gioco",
+          "risposta": "Dredge"
+        }
+      ],
+      "giusto": "Sì!",
+      "sbagliato": "No, non è quella. Riprova.",
+      "vintoTitolo": "Quattro su quattro!",
+      "vinto": "Tutte gonfie, nessuna scoppiata."
+    },
+    {
+      "id": "buio",
+      "tipo": "buio",
+      "gioco": true,
+      "etichetta": "Al buio",
+      "titolo": "Al buio",
+      "sbloccaIl": null,
+      "cuori": 1,
+      "parola": "VIAGGIO",
+      "consegna": "La città dorme e si è spento tutto. Il mouse è la tua torcia: dove passa la luce, le cose tornano a vedersi. Qui in mezzo sono nascoste 7 lettere: quando ne illumini una, cliccala.",
+      "descrizione": "Una città di notte, in blu: tetti, una torre illuminata, la luna e una fermata del bus dove due persone aspettano con una valigia.",
+      "vinto": "VIAGGIO. Si accende tutta la città: alla fermata due persone aspettano, con la valigia già pronta. Mettila accanto alle altre parole."
+    },
+    {
+      "id": "canzoni",
+      "tipo": "canzoni",
+      "etichetta": "Canzoni",
+      "titolo": "Come mi sento quando sto con te",
+      "sbloccaIl": null,
+      "cuori": 1,
+      "rileggibile": true,
+      "immagine": "assets/img/cuore.webp",
+      "descrizioneImmagine": "Una ragazza guarda in alto, in un cielo di notte. Dal suo petto esplode un cuore di luce e intorno partono strisce di colori e stelle.",
+      "canzoni": [
+        {
+          "titolo": "Something About You",
+          "artista": "Eyedress, Dent May",
+          "link": "https://open.spotify.com/track/0kFFvTvmSgJeNkVKPFaplu"
+        },
+        {
+          "titolo": "Pretty Boy",
+          "artista": "The Neighbourhood",
+          "link": "https://open.spotify.com/track/7IL8PSVwLOJxqYne6azxQv"
+        },
+        {
+          "titolo": "Lovers Rock",
+          "artista": "TV Girl",
+          "link": "https://open.spotify.com/track/6dBUzqjtbnIa1TwYbyw5CM"
+        },
+        {
+          "titolo": "I Wanna Be Yours",
+          "artista": "Arctic Monkeys",
+          "link": "https://open.spotify.com/track/5XeFesFbtLpXzIVDNQP22n"
+        },
+        {
+          "titolo": "Torcida",
+          "artista": "Bresh",
+          "link": "https://open.spotify.com/track/50okpBf3MvXr4FyWB6jJIK"
+        },
+        {
+          "titolo": "Devastante",
+          "artista": "Olly, Juli",
+          "link": "https://open.spotify.com/track/01XexSX2HDgVDxnnHEBblB"
+        },
+        {
+          "titolo": "Red Light",
+          "artista": "Tedua",
+          "link": "https://open.spotify.com/track/1kZLATTXQa5BtEKH8GbW2U"
+        },
+        {
+          "titolo": "Fantasmi (feat. Geolier)",
+          "artista": "Rose Villain, Geolier",
+          "link": "https://open.spotify.com/track/0uXDSAM6q44glALKnQQyqW"
+        },
+        {
+          "titolo": "ALTROVE",
+          "artista": "Ultimo",
+          "link": "https://open.spotify.com/track/1A1xTBtNnJ09JNINiLjdOK"
+        },
+        {
+          "titolo": "ESTATE 80",
+          "artista": "bnkr44",
+          "link": "https://open.spotify.com/track/5QJ2FsEt4kvkEbGW37L1VO"
+        },
+        {
+          "titolo": "Mille Notti",
+          "artista": "Fasma, GG",
+          "link": "https://open.spotify.com/track/0Jp5rqBHsyyAtNrjCodjDj"
+        },
+        {
+          "titolo": "La tua canzone",
+          "artista": "Coez",
+          "link": "https://open.spotify.com/track/4Z43nMEiOiNeDrqu2BN0JD"
+        },
+        {
+          "titolo": "ELEGANTE (feat. Sfera Ebbasta)",
+          "artista": "DrefGold, Sfera Ebbasta",
+          "link": "https://open.spotify.com/track/7qADAhkEs9vv3ll4hP8ybC"
+        },
+        {
+          "titolo": "Angelina Jolie",
+          "artista": "Bresh, SHUNE",
+          "link": "https://open.spotify.com/track/2wDBnfPlixUHdqrS1HvpvY"
+        },
+        {
+          "titolo": "EPISODIO D'AMORE",
+          "artista": "Geolier, Takagi & Ketra, Dat Boi Dee",
+          "link": "https://open.spotify.com/track/1IkzT4wzFJRbFOmKOSqTen"
+        },
+        {
+          "titolo": "Rossetto e caffè",
+          "artista": "Sal Da Vinci",
+          "link": "https://open.spotify.com/track/1nLGeFQuY7PFxrou3ezEvP"
+        },
+        {
+          "titolo": "Prometto (feat. Rkomi & Luchè)",
+          "artista": "Night Skinny, Rkomi, Luchè",
+          "link": "https://open.spotify.com/track/35DgCphwTxRkI2jUec0mWA"
+        },
+        {
+          "titolo": "Superclassico",
+          "artista": "Ernia",
+          "link": "https://open.spotify.com/track/6Ahg1hncxUdK0ICqU03BCu"
+        },
+        {
+          "titolo": "2020 Baby",
+          "artista": "Poli Ok, Uzi Lvke, Dogslife, Master Code",
+          "link": "https://open.spotify.com/track/50a0HORfd7wRAVY2DYz1Ed"
+        },
+        {
+          "titolo": "Graffi sulla Pelle",
+          "artista": "Mose",
+          "link": "https://open.spotify.com/track/1volAecRGP3phq2sbvlRjT"
+        },
+        {
+          "titolo": "La Parte Più Bella Di Me",
+          "artista": "Anto Paga, Nicky Noise",
+          "link": "https://open.spotify.com/track/23PcQBIoHe0ujUv8vgoK89"
+        },
+        {
+          "titolo": "Vorrei Dirti",
+          "artista": "Anto Paga",
+          "link": "https://open.spotify.com/track/4zpAnyVfs0EQbD6VSZ6Dgs"
+        },
+        {
+          "titolo": "Glory Box",
+          "artista": "Portishead",
+          "link": "https://open.spotify.com/track/3Ty7OTBNSigGEpeW2PqcsC"
+        }
+      ]
+    }
+  ],
+  "finale": {
+    "id": "finale",
+    "tipo": "finale",
+    "ciondolo": "luna",
+    "titolo": "Livello finale",
+    "sbloccaIl": "2026-12-28",
+    "cuori": 0,
+    "richiedeCuori": 10,
+    "foto": "assets/img/finale-segnaposto.webp",
+    "messaggio": "Messaggio finale segnaposto."
+  },
+  "giochi": {
+    "parole": {
+      "lunghezza": 5,
+      "tentativi": 6,
+      "parole": [
+        "CUORE",
+        "STELLA",
+        "REGALO"
+      ],
+      "_nota": "Fase 2: parole vere da compilare."
+    },
+    "chi-sono": {
+      "_nota": "Fase 2: personaggi da compilare."
+    },
+    "quiz": {
+      "_nota": "Fase 2: domande da compilare."
+    },
+    "platform": {
+      "tappe": [
+        "Tappa 1",
+        "Tappa 2",
+        "Tappa 3"
+      ],
+      "punti": {
+        "foto": 10000,
+        "tramonto": 20000,
+        "treGatti": 20000,
+        "ciboBuono": 100000,
+        "aereoPerso": -30000,
+        "bigliettoDimenticato": -15000
+      }
+    },
+    "mappa": {
+      "luoghi": [],
+      "_nota": "Fase 2: luoghi da compilare."
+    }
+  }
+}

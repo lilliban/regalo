@@ -1,0 +1,38 @@
+/* Lo sfondo della schermata dell'accusa: carta blu, lettere crema a pennello, un pesce che sbuca. */
+.acc {
+  --acc-blu: #24489a;
+  --acc-blu-scuro: #1a3678;
+  --acc-crema: #f3ead6;
+  position: absolute; inset: 0; overflow: hidden; z-index: 0; pointer-events: none;
+  background:
+    radial-gradient(120% 90% at 30% 20%, transparent 40%, rgba(10, 22, 60, .35) 100%),
+    var(--acc-blu);
+}
+.acc__filtri { position: absolute; }
+
+.acc__scritta {
+  position: absolute; left: clamp(20px, 4.5vw, 72px); top: clamp(20px, 6vh, 64px);
+  width: min(52vw, 82vh); height: auto; overflow: visible;
+}
+.acc__scritta text {
+  font-family: "Montserrat", system-ui, sans-serif; font-weight: 900;
+  fill: var(--acc-crema);
+}
+
+.acc__pesce {
+  position: absolute; right: 0; bottom: 0;
+  width: min(50vw, 96vh); height: auto; overflow: visible;
+  transform-origin: 100% 100%;
+}
+
+/* grana di carta su tutto, colore compreso */
+.acc__grana {
+  position: absolute; inset: 0; opacity: .32; mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1  0 0 0 0 .12  0 0 0 0 .2  0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23g)'/%3E%3C/svg%3E");
+}
+
+/* telefono: scritta in alto a tutta larghezza, il pesce in basso */
+@media (max-width: 760px), (max-aspect-ratio: 4/5) {
+  .acc__scritta { width: calc(100vw - 40px); left: 20px; }
+  .acc__pesce { width: min(78vw, 52vh); }
+}
